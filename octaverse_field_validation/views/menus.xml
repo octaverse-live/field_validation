@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_validation_root" name="Validation Rules" parent="base.menu_administration" sequence="3"
+              groups="base.group_system"/>
+    <menuitem id="menu_validation_rules" name="Rules" parent="menu_validation_root" action="action_validation_rule" sequence="1"/>
+    <menuitem id="menu_validation_hits" name="Blocked Saves" parent="menu_validation_root" action="action_validation_rule_hit" sequence="2"/>
+</odoo>
